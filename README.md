@@ -228,6 +228,12 @@ GET /countries
 }
 ```
 
+## 📊 Project Visualization
+
+The following visualization represents the comparison of country populations and geographical areas generated using Matplotlib.
+
+![Population vs Area Chart](population_vs_area.png)
+
 ## 📊 Project Outputs
 
 The project generates the following outputs:
